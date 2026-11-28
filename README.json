@@ -216,7 +216,7 @@
                 "id": 378303363,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-11-27T15:00:14Z",
+                "last_commit": "2026-11-27T23:35:27Z",
                 "open_issues": 3,
                 "owner": "yohasebe",
                 "repo": "ruby-spacy",
@@ -2317,8 +2317,8 @@
             "id": 9831101,
             "language": "Ruby",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-24T09:44:51Z",
-            "open_issues": 39,
+            "last_commit": "2026-11-27T19:33:40Z",
+            "open_issues": 26,
             "owner": "elastic",
             "repo": "elasticsearch-ruby",
             "stars": 1973,
@@ -2401,11 +2401,11 @@
             "id": 8514,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-27T17:27:42Z",
-            "open_issues": 1742,
+            "last_commit": "2026-11-28T14:30:12Z",
+            "open_issues": 1744,
             "owner": "rails",
             "repo": "rails",
-            "stars": 59164,
+            "stars": 59071,
             "topics": [
               "activejob",
               "activerecord",
@@ -2520,8 +2520,8 @@
             "id": 795488,
             "language": "Ruby",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-21T07:52:35Z",
-            "open_issues": 6,
+            "last_commit": "2026-11-28T07:52:23Z",
+            "open_issues": 7,
             "owner": "mudge",
             "repo": "re2",
             "stars": 155,
@@ -2893,7 +2893,7 @@
             "open_issues": 34,
             "owner": "jtoy",
             "repo": "awesome-tensorflow",
-            "stars": 17534,
+            "stars": 17533,
             "topics": []
           },
           "first_seen": "2026-08-28T19:36:22.068Z"
@@ -2963,7 +2963,7 @@
             "open_issues": 18,
             "owner": "edobashira",
             "repo": "speech-language-processing",
-            "stars": 2225,
+            "stars": 2226,
             "topics": []
           },
           "first_seen": "2026-08-28T19:36:22.068Z"
@@ -3048,7 +3048,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T17:40:06.326Z",
+    "last_updated": "2026-11-28T16:25:20.870Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated List: Practical Natural Language Processing done in Ruby",
