@@ -21,7 +21,7 @@
                 "open_issues": 37,
                 "owner": "grosser",
                 "repo": "parallel",
-                "stars": 4268,
+                "stars": 4269,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:22.068Z"
@@ -290,8 +290,8 @@
                     "id": 20343475,
                     "language": "Ruby",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-26T10:36:57Z",
-                    "open_issues": 34,
+                    "last_commit": "2026-11-29T16:26:44Z",
+                    "open_issues": 35,
                     "owner": "googleapis",
                     "repo": "google-cloud-ruby",
                     "stars": 1428,
@@ -1272,8 +1272,8 @@
                 "id": 3277842,
                 "language": "Ruby",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T18:53:40Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-29T13:40:30Z",
+                "open_issues": 152,
                 "owner": "googleapis",
                 "repo": "google-api-ruby-client",
                 "stars": 2899,
@@ -1708,7 +1708,7 @@
             "open_issues": 15,
             "owner": "litaio",
             "repo": "lita",
-            "stars": 1666,
+            "stars": 1665,
             "topics": [
               "chatbot",
               "chatops",
@@ -2296,8 +2296,8 @@
             "id": 3277842,
             "language": "Ruby",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T18:53:40Z",
-            "open_issues": 10,
+            "last_commit": "2026-11-29T13:40:30Z",
+            "open_issues": 152,
             "owner": "googleapis",
             "repo": "google-api-ruby-client",
             "stars": 2899,
@@ -2401,11 +2401,11 @@
             "id": 8514,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-28T14:30:12Z",
-            "open_issues": 1744,
+            "last_commit": "2026-11-29T09:12:34Z",
+            "open_issues": 1752,
             "owner": "rails",
             "repo": "rails",
-            "stars": 59071,
+            "stars": 59098,
             "topics": [
               "activejob",
               "activerecord",
@@ -2914,7 +2914,7 @@
             "open_issues": 14,
             "owner": "markets",
             "repo": "awesome-ruby",
-            "stars": 14190,
+            "stars": 14192,
             "topics": [
               "awesome",
               "awesome-list",
@@ -3048,7 +3048,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:25:20.870Z",
+    "last_updated": "2026-11-29T16:31:42.657Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated List: Practical Natural Language Processing done in Ruby",
