@@ -21,7 +21,7 @@
                 "open_issues": 37,
                 "owner": "grosser",
                 "repo": "parallel",
-                "stars": 4269,
+                "stars": 4268,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:22.068Z"
@@ -290,7 +290,7 @@
                     "id": 20343475,
                     "language": "Ruby",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-29T16:26:44Z",
+                    "last_commit": "2026-11-30T19:26:11Z",
                     "open_issues": 35,
                     "owner": "googleapis",
                     "repo": "google-cloud-ruby",
@@ -982,7 +982,7 @@
                 "open_issues": 1,
                 "owner": "jpmckinney",
                 "repo": "tf-idf-similarity",
-                "stars": 793,
+                "stars": 794,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:22.068Z"
@@ -1272,8 +1272,8 @@
                 "id": 3277842,
                 "language": "Ruby",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T13:40:30Z",
-                "open_issues": 152,
+                "last_commit": "2026-11-30T20:08:21Z",
+                "open_issues": 125,
                 "owner": "googleapis",
                 "repo": "google-api-ruby-client",
                 "stars": 2899,
@@ -1814,7 +1814,7 @@
             "open_issues": 10,
             "owner": "igrigorik",
             "repo": "decisiontree",
-            "stars": 1503,
+            "stars": 1504,
             "topics": [
               "decision-tree",
               "machine-learning",
@@ -2296,8 +2296,8 @@
             "id": 3277842,
             "language": "Ruby",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T13:40:30Z",
-            "open_issues": 152,
+            "last_commit": "2026-11-30T20:08:21Z",
+            "open_issues": 125,
             "owner": "googleapis",
             "repo": "google-api-ruby-client",
             "stars": 2899,
@@ -2317,7 +2317,7 @@
             "id": 9831101,
             "language": "Ruby",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T19:33:40Z",
+            "last_commit": "2026-11-30T06:09:12Z",
             "open_issues": 26,
             "owner": "elastic",
             "repo": "elasticsearch-ruby",
@@ -2401,11 +2401,11 @@
             "id": 8514,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-29T09:12:34Z",
-            "open_issues": 1752,
+            "last_commit": "2026-11-30T19:00:22Z",
+            "open_issues": 1726,
             "owner": "rails",
             "repo": "rails",
-            "stars": 59098,
+            "stars": 59121,
             "topics": [
               "activejob",
               "activerecord",
@@ -2893,7 +2893,7 @@
             "open_issues": 34,
             "owner": "jtoy",
             "repo": "awesome-tensorflow",
-            "stars": 17533,
+            "stars": 17534,
             "topics": []
           },
           "first_seen": "2026-08-28T19:36:22.068Z"
@@ -2911,7 +2911,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-17T08:46:42Z",
-            "open_issues": 14,
+            "open_issues": 15,
             "owner": "markets",
             "repo": "awesome-ruby",
             "stars": 14192,
@@ -3048,7 +3048,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:31:42.657Z",
+    "last_updated": "2026-11-30T20:31:36.309Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated List: Practical Natural Language Processing done in Ruby",
