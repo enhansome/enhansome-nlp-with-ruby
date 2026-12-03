@@ -21,7 +21,7 @@
                 "open_issues": 37,
                 "owner": "grosser",
                 "repo": "parallel",
-                "stars": 4268,
+                "stars": 4267,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:22.068Z"
@@ -157,7 +157,7 @@
                 "open_issues": 35,
                 "owner": "louismullie",
                 "repo": "treat",
-                "stars": 1367,
+                "stars": 1366,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:22.068Z"
@@ -178,7 +178,7 @@
                 "open_issues": 18,
                 "owner": "louismullie",
                 "repo": "stanford-core-nlp",
-                "stars": 436,
+                "stars": 435,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:22.068Z"
@@ -290,11 +290,11 @@
                     "id": 20343475,
                     "language": "Ruby",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T21:01:35Z",
-                    "open_issues": 31,
+                    "last_commit": "2026-12-03T05:28:38Z",
+                    "open_issues": 36,
                     "owner": "googleapis",
                     "repo": "google-cloud-ruby",
-                    "stars": 1428,
+                    "stars": 1427,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:36:22.068Z"
@@ -315,7 +315,7 @@
                     "open_issues": 2,
                     "owner": "wit-ai",
                     "repo": "wit-ruby",
-                    "stars": 280,
+                    "stars": 279,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:36:22.068Z"
@@ -728,7 +728,7 @@
                     "open_issues": 7,
                     "owner": "abitdodgy",
                     "repo": "words_counted",
-                    "stars": 165,
+                    "stars": 164,
                     "topics": [
                       "natural-language-processing",
                       "nlp",
@@ -1273,10 +1273,10 @@
                 "language": "Ruby",
                 "license": "Apache-2.0",
                 "last_commit": "2026-12-02T00:30:33Z",
-                "open_issues": 9,
+                "open_issues": 10,
                 "owner": "googleapis",
                 "repo": "google-api-ruby-client",
-                "stars": 2899,
+                "stars": 2898,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:22.068Z"
@@ -1297,7 +1297,7 @@
                 "open_issues": 0,
                 "owner": "pawurb",
                 "repo": "termit",
-                "stars": 502,
+                "stars": 501,
                 "topics": [
                   "google-translate",
                   "ruby",
@@ -1405,7 +1405,7 @@
                 "open_issues": 147,
                 "owner": "mojombo",
                 "repo": "chronic",
-                "stars": 3253,
+                "stars": 3254,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:22.068Z"
@@ -1782,7 +1782,7 @@
             "open_issues": 5,
             "owner": "doches",
             "repo": "rwordnet",
-            "stars": 91,
+            "stars": 90,
             "topics": [
               "nlp-library",
               "ruby",
@@ -1814,7 +1814,7 @@
             "open_issues": 10,
             "owner": "igrigorik",
             "repo": "decisiontree",
-            "stars": 1504,
+            "stars": 1503,
             "topics": [
               "decision-tree",
               "machine-learning",
@@ -1931,7 +1931,7 @@
             "open_issues": 3,
             "owner": "oasic",
             "repo": "nbayes",
-            "stars": 155,
+            "stars": 154,
             "topics": []
           },
           "first_seen": "2026-08-28T19:36:22.068Z"
@@ -1994,7 +1994,7 @@
             "open_issues": 0,
             "owner": "paulgoetze",
             "repo": "weka-jruby",
-            "stars": 65,
+            "stars": 64,
             "topics": [
               "classification",
               "clustering",
@@ -2245,7 +2245,7 @@
             "open_issues": 53,
             "owner": "elastic",
             "repo": "elasticsearch-rails",
-            "stars": 3079,
+            "stars": 3078,
             "topics": [
               "activemodel",
               "activerecord",
@@ -2274,7 +2274,7 @@
             "open_issues": 153,
             "owner": "sunspot",
             "repo": "sunspot",
-            "stars": 2977,
+            "stars": 2976,
             "topics": [
               "ruby",
               "solr",
@@ -2297,10 +2297,10 @@
             "language": "Ruby",
             "license": "Apache-2.0",
             "last_commit": "2026-12-02T00:30:33Z",
-            "open_issues": 9,
+            "open_issues": 10,
             "owner": "googleapis",
             "repo": "google-api-ruby-client",
-            "stars": 2899,
+            "stars": 2898,
             "topics": []
           },
           "first_seen": "2026-08-28T19:36:22.068Z"
@@ -2401,11 +2401,11 @@
             "id": 8514,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-12-01T20:06:31Z",
-            "open_issues": 1734,
+            "last_commit": "2026-12-03T07:21:32Z",
+            "open_issues": 1741,
             "owner": "rails",
             "repo": "rails",
-            "stars": 59161,
+            "stars": 59190,
             "topics": [
               "activejob",
               "activerecord",
@@ -2434,7 +2434,7 @@
             "open_issues": 18,
             "owner": "seamusabshere",
             "repo": "fuzzy_match",
-            "stars": 686,
+            "stars": 685,
             "topics": []
           },
           "first_seen": "2026-08-28T19:36:22.068Z"
@@ -2455,7 +2455,7 @@
             "open_issues": 11,
             "owner": "ryan-endacott",
             "repo": "verbal_expressions",
-            "stars": 568,
+            "stars": 567,
             "topics": []
           },
           "first_seen": "2026-08-28T19:36:22.068Z"
@@ -2476,7 +2476,7 @@
             "open_issues": 9,
             "owner": "tom-lord",
             "repo": "regexp-examples",
-            "stars": 518,
+            "stars": 517,
             "topics": [
               "data-generation",
               "mri",
@@ -2768,7 +2768,7 @@
             "open_issues": 7,
             "owner": "abitdodgy",
             "repo": "words_counted",
-            "stars": 165,
+            "stars": 164,
             "topics": [
               "natural-language-processing",
               "nlp",
@@ -2866,7 +2866,7 @@
             "open_issues": 6,
             "owner": "ssoper",
             "repo": "summarize",
-            "stars": 203,
+            "stars": 202,
             "topics": []
           },
           "first_seen": "2026-08-28T19:36:22.068Z"
@@ -2911,10 +2911,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-17T08:46:42Z",
-            "open_issues": 15,
+            "open_issues": 14,
             "owner": "markets",
             "repo": "awesome-ruby",
-            "stars": 14192,
+            "stars": 14193,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2960,10 +2960,10 @@
             "language": null,
             "license": null,
             "last_commit": "2019-04-02T12:35:13Z",
-            "open_issues": 18,
+            "open_issues": 19,
             "owner": "edobashira",
             "repo": "speech-language-processing",
-            "stars": 2226,
+            "stars": 2225,
             "topics": []
           },
           "first_seen": "2026-08-28T19:36:22.068Z"
@@ -2984,7 +2984,7 @@
             "open_issues": 2,
             "owner": "diasks2",
             "repo": "ruby-nlp",
-            "stars": 1284,
+            "stars": 1283,
             "topics": []
           },
           "first_seen": "2026-08-28T19:36:22.068Z"
@@ -3048,7 +3048,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:01:21.294Z",
+    "last_updated": "2026-12-03T09:27:52.441Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated List: Practical Natural Language Processing done in Ruby",
@@ -3060,7 +3060,7 @@
       "open_issues": 7,
       "owner": "arbox",
       "repo": "nlp-with-ruby",
-      "stars": 1076,
+      "stars": 1075,
       "topics": [
         "awesome",
         "awesome-list",

@@ -1,8 +1,8 @@
 <img src="header.png" align="center">
 
-[![Awesome](https://awesome.re/badge-flat.svg)](https://github.com/sindresorhus/awesome#readme) ⭐ 546,098 | 🐛 102 | 📅 2026-09-02 [![Support Me](https://img.shields.io/badge/%F0%9F%92%97-Support%20Me-blue.svg?style=flat-square)](https://www.patreon.com/arbox)
+[![Awesome](https://awesome.re/badge-flat.svg)](https://github.com/sindresorhus/awesome#readme) ⭐ 546,756 | 🐛 102 | 📅 2026-09-02 [![Support Me](https://img.shields.io/badge/%F0%9F%92%97-Support%20Me-blue.svg?style=flat-square)](https://www.patreon.com/arbox)
 
-\[[RubyML](https://github.com/arbox/machine-learning-with-ruby) ⭐ 2,226 | 🐛 6 | 🌐 Ruby | 📅 2024-12-26 |
+\[[RubyML](https://github.com/arbox/machine-learning-with-ruby) ⭐ 2,225 | 🐛 6 | 🌐 Ruby | 📅 2024-12-26 |
 [RubyDataScience](https://github.com/arbox/data-science-with-ruby) ⭐ 723 | 🐛 1 | 🌐 Ruby | 📅 2023-07-19 |
 [RubyInterop](https://github.com/arbox/ruby-interoperability) ⭐ 42 | 🐛 1 | 🌐 Ruby | 📅 2020-11-16]
 
@@ -10,7 +10,7 @@
 
 > Useful resources for text processing in Ruby
 
-This curated list comprises [*awesome*](https://github.com/sindresorhus/awesome/blob/master/awesome.md) ⭐ 546,098 | 🐛 102 | 📅 2026-09-02
+This curated list comprises [*awesome*](https://github.com/sindresorhus/awesome/blob/master/awesome.md) ⭐ 546,756 | 🐛 102 | 📅 2026-09-02
 resources, libraries, information sources about computational processing of texts
 in human languages with the [Ruby programming language](ruby).
 That field is often referred to as
@@ -96,7 +96,7 @@ An NLP Pipeline starts with a plain text.
 
 ### Pipeline Generation
 
-* [parallel](https://github.com/grosser/parallel) ⭐ 4,268 | 🐛 37 | 🌐 Ruby | 📅 2026-10-05 -
+* [parallel](https://github.com/grosser/parallel) ⭐ 4,267 | 🐛 37 | 🌐 Ruby | 📅 2026-10-05 -
   Supervisor for parallel execution on multiple CPUs or in many threads.
 * [ruby-spark](https://github.com/ondra-m/ruby-spark) ⭐ 225 | 🐛 23 | 🌐 Ruby | 📅 2017-08-31 -
   Spark bindings with an easy to understand DSL.
@@ -109,14 +109,14 @@ An NLP Pipeline starts with a plain text.
 
 ### Multipurpose Engines
 
-* [treat](https://github.com/louismullie/treat) ⭐ 1,367 | 🐛 35 | 🌐 Ruby | 📅 2025-05-16 -
+* [treat](https://github.com/louismullie/treat) ⭐ 1,366 | 🐛 35 | 🌐 Ruby | 📅 2025-05-16 -
   Natural Language Processing framework for Ruby (like [NLTK](http://www.nltk.org/) for Python).
-* [stanford-core-nlp](https://github.com/louismullie/stanford-core-nlp) ⭐ 436 | 🐛 18 | 🌐 Ruby | 📅 2025-05-16 -
+* [stanford-core-nlp](https://github.com/louismullie/stanford-core-nlp) ⭐ 435 | 🐛 18 | 🌐 Ruby | 📅 2025-05-16 -
   Ruby Bindings for the Stanford [CoreNLP](https://github.com/stanfordnlp/CoreNLP) ⭐ 10,130 | 🐛 197 | 🌐 Java | 📅 2026-11-29 tools.
 * [open-nlp](https://github.com/louismullie/open-nlp) ⭐ 91 | 🐛 2 | 🌐 Ruby | 📅 2025-05-16 -
   Ruby Bindings for the [OpenNLP](https://opennlp.apache.org/) Toolkit.
 * [ruby-spacy](https://github.com/yohasebe/ruby-spacy) ⭐ 69 | 🐛 3 | 🌐 Ruby | 📅 2026-11-27 —
-  Wrapper module for spaCy NLP library via [PyCall](https://github.com/mrkn/pycall.rb) ⭐ 1,121 | 🐛 50 | 🌐 Ruby | 📅 2026-12-01.
+  Wrapper module for spaCy NLP library via [PyCall](https://github.com/mrkn/pycall.rb) ⭐ 1,120 | 🐛 50 | 🌐 Ruby | 📅 2026-12-01.
 * [open\_nlp](https://github.com/hck/open_nlp) ⭐ 11 | 🐛 1 | 🌐 Ruby | 📅 2018-11-28 -
   JRuby Bindings for the [OpenNLP](https://opennlp.apache.org/) Toolkit.
 * [nlp\_toolz](https://github.com/LeFnord/nlp_toolz) ⚠️ Archived -
@@ -125,9 +125,9 @@ An NLP Pipeline starts with a plain text.
 
 #### On-line APIs
 
-* [google-cloud-language](https://github.com/googleapis/google-cloud-ruby/tree/master/google-cloud-language) ⭐ 1,428 | 🐛 31 | 🌐 Ruby | 📅 2026-12-01 -
+* [google-cloud-language](https://github.com/googleapis/google-cloud-ruby/tree/master/google-cloud-language) ⭐ 1,427 | 🐛 36 | 🌐 Ruby | 📅 2026-12-03 -
   Google's Natural Language service API for Ruby.
-* [wit-ruby](https://github.com/wit-ai/wit-ruby) ⭐ 280 | 🐛 2 | 🌐 Ruby | 📅 2022-05-09 -
+* [wit-ruby](https://github.com/wit-ai/wit-ruby) ⭐ 279 | 🐛 2 | 🌐 Ruby | 📅 2022-05-09 -
   Ruby client library for the [Wit.ai](https://wit.ai/) Language Understanding Platform.
 * [alchemyapi\_ruby](https://github.com/alchemyapi/alchemyapi_ruby) ⚠️ Archived -
   Legacy Ruby SDK for AlchemyAPI/Bluemix.
@@ -189,7 +189,7 @@ are often collected in dictionaries.
 
 #### Lexical Statistics: Counting Types and Tokens
 
-* [words\_counted](https://github.com/abitdodgy/words_counted) ⭐ 165 | 🐛 7 | 🌐 Ruby | 📅 2021-10-28 -
+* [words\_counted](https://github.com/abitdodgy/words_counted) ⭐ 164 | 🐛 7 | 🌐 Ruby | 📅 2021-10-28 -
   Pure Ruby library counting word statistics with different custom options.
 * [wc](https://github.com/thesp0nge/wc) ⭐ 6 | 🐛 0 | 🌐 JavaScript | 📅 2011-11-15 -
   Facilities to count word occurrences in a text.
@@ -215,7 +215,7 @@ are often collected in dictionaries.
 #### Constituency Parsing
 
 * [rsyntaxtree](https://github.com/yohasebe/rsyntaxtree) ⭐ 129 | 🐛 1 | 🌐 Ruby | 📅 2026-11-27 -
-  Visualization for syntactic trees in Ruby based on [RMagick](https://github.com/rmagick/rmagick) ⭐ 731 | 🐛 4 | 🌐 C++ | 📅 2026-11-30. <sup>\[dep: [ImageMagick](#imagemagick)]</sup>
+  Visualization for syntactic trees in Ruby based on [RMagick](https://github.com/rmagick/rmagick) ⭐ 731 | 🐛 4 | 🌐 C++ | 📅 2026-12-02. <sup>\[dep: [ImageMagick](#imagemagick)]</sup>
 * [rley](https://github.com/famished-tiger/Rley) ⭐ 37 | 🐛 2 | 🌐 Ruby | 📅 2025-03-18 -
   Pure Ruby implementation of the [Earley](https://en.wikipedia.org/wiki/Earley_parser)
   Parsing Algorithm for Context-Free Constituency Grammars.
@@ -262,7 +262,7 @@ are often collected in dictionaries.
 
 ### Machine Translation
 
-* [google-api-client](https://github.com/googleapis/google-api-ruby-client) ⭐ 2,899 | 🐛 9 | 🌐 Ruby | 📅 2026-12-02 -
+* [google-api-client](https://github.com/googleapis/google-api-ruby-client) ⭐ 2,898 | 🐛 10 | 🌐 Ruby | 📅 2026-12-02 -
   Google API Ruby Client.
 * [termit](https://github.com/pawurb/termit) ⚠️ Archived -
   Google Translate with speech synthesis in your terminal.
@@ -279,7 +279,7 @@ are often collected in dictionaries.
 
 ### Numbers, Dates, and Time Parsing
 
-* [chronic](https://github.com/mojombo/chronic) ⭐ 3,253 | 🐛 147 | 🌐 Ruby | 📅 2023-09-28 -
+* [chronic](https://github.com/mojombo/chronic) ⭐ 3,254 | 🐛 147 | 🌐 Ruby | 📅 2023-09-28 -
   Pure Ruby natural language date parser.
 * [chronic\_duration](https://github.com/henrypoydar/chronic_duration) ⚠️ Archived -
   Pure Ruby parser for elapsed time.
@@ -323,7 +323,7 @@ are often collected in dictionaries.
 
 * [wordnet](https://github.com/ged/ruby-wordnet/blob/master/README.rdoc) ⭐ 140 | 🐛 0 | 🌐 Ruby | 📅 2023-05-10 -
   Performance tuned bindings for the [Princeton WordNet®](https://wordnet.princeton.edu/).
-* [rwordnet](https://github.com/doches/rwordnet) ⭐ 91 | 🐛 5 | 🌐 Ruby | 📅 2019-08-22 -
+* [rwordnet](https://github.com/doches/rwordnet) ⭐ 90 | 🐛 5 | 🌐 Ruby | 📅 2019-08-22 -
   Pure Ruby self contained API library for the [Princeton WordNet®](https://wordnet.princeton.edu/).
 
 ## Machine Learning Libraries
@@ -334,7 +334,7 @@ for Ruby.
 
 For more up-to-date list please look at the [Awesome ML with Ruby][ml-with-ruby] list.
 
-* [decisiontree](https://github.com/igrigorik/decisiontree) ⭐ 1,504 | 🐛 10 | 🌐 Ruby | 📅 2018-10-31 -
+* [decisiontree](https://github.com/igrigorik/decisiontree) ⭐ 1,503 | 🐛 10 | 🌐 Ruby | 📅 2018-10-31 -
   Decision Tree ID3 Algorithm in pure Ruby <sup>\[[post](https://www.igvita.com/2007/04/16/decision-tree-learning-in-ruby/)]</sup>.
 * [classifier-reborn](https://github.com/jekyll/classifier-reborn) ⭐ 559 | 🐛 28 | 🌐 Ruby | 📅 2024-05-27 -
   General classifier module to allow Bayesian and other types of classifications.
@@ -342,14 +342,14 @@ For more up-to-date list please look at the [Awesome ML with Ruby][ml-with-ruby]
   Ruby bindings to the [Fast Artificial Neural Network Library (FANN)](http://leenissen.dk/fann/wp/).
 * [rb-libsvm](https://github.com/febeling/rb-libsvm) ⭐ 279 | 🐛 2 | 🌐 C++ | 📅 2023-12-07 -
   Support Vector Machines with Ruby.
-* [nbayes](https://github.com/oasic/nbayes) ⭐ 155 | 🐛 3 | 🌐 Ruby | 📅 2024-02-12 -
+* [nbayes](https://github.com/oasic/nbayes) ⭐ 154 | 🐛 3 | 🌐 Ruby | 📅 2024-02-12 -
   Full-featured, Ruby implementation of Naive Bayes.
 * [lda-ruby](https://github.com/ealdent/lda-ruby) ⭐ 135 | 🐛 0 | 🌐 Ruby | 📅 2026-05-04 -
   Ruby implementation of the [LDA](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation)
   (Latent Dirichlet Allocation) for automatic Topic Modelling and Document Clustering.
 * [liblinear-ruby-swig](https://github.com/tomz/liblinear-ruby-swig) ⭐ 83 | 🐛 5 | 🌐 C++ | 📅 2023-06-27 -
   Ruby interface to LIBLINEAR (much more efficient than LIBSVM for text classification).
-* [weka](https://github.com/paulgoetze/weka-jruby) ⭐ 65 | 🐛 0 | 🌐 Ruby | 📅 2026-06-24 -
+* [weka](https://github.com/paulgoetze/weka-jruby) ⭐ 64 | 🐛 0 | 🌐 Ruby | 📅 2026-06-24 -
   JRuby bindings for Weka, different ML algorithms implemented through Weka.
 * [naive\_bayes](https://github.com/reddavis/Naive-Bayes) ⭐ 49 | 🐛 6 | 🌐 Ruby | 📅 2012-01-29 -
   Simple Naive Bayes classifier.
@@ -373,7 +373,7 @@ section on the [Data Science with Ruby][ds-with-ruby] list.
 ## Optical Character Recognition
 
 * [tesseract-ocr](https://github.com/meh/ruby-tesseract-ocr) ⭐ 640 | 🐛 24 | 🌐 Ruby | 📅 2017-07-02 -
-  FFI based wrapper over the [Tesseract OCR Engine](https://github.com/tesseract-ocr/tesseract) ⭐ 77,753 | 🐛 490 | 🌐 C++ | 📅 2026-11-30.
+  FFI based wrapper over the [Tesseract OCR Engine](https://github.com/tesseract-ocr/tesseract) ⭐ 77,768 | 🐛 492 | 🌐 C++ | 📅 2026-12-03.
 
 ## Text Extraction
 
@@ -383,11 +383,11 @@ section on the [Data Science with Ruby][ds-with-ruby] list.
 
 ## Full Text Search, Information Retrieval, Indexing
 
-* [elasticsearch-rails](https://github.com/elastic/elasticsearch-rails) ⭐ 3,079 | 🐛 53 | 🌐 Ruby | 📅 2025-10-08 -
+* [elasticsearch-rails](https://github.com/elastic/elasticsearch-rails) ⭐ 3,078 | 🐛 53 | 🌐 Ruby | 📅 2025-10-08 -
   Ruby and Rails integrations for [Elasticsearch](https://www.elastic.co/).
-* [sunspot](https://github.com/sunspot/sunspot) ⭐ 2,977 | 🐛 153 | 🌐 JavaScript | 📅 2026-10-24 -
+* [sunspot](https://github.com/sunspot/sunspot) ⭐ 2,976 | 🐛 153 | 🌐 JavaScript | 📅 2026-10-24 -
   Rails centric client for [Apache Solr](http://lucene.apache.org/solr/).
-* [google-api-client](https://github.com/googleapis/google-api-ruby-client) ⭐ 2,899 | 🐛 9 | 🌐 Ruby | 📅 2026-12-02 -
+* [google-api-client](https://github.com/googleapis/google-api-ruby-client) ⭐ 2,898 | 🐛 10 | 🌐 Ruby | 📅 2026-12-02 -
   Ruby API library for [Google](https://developers.google.com/api-client-library/ruby/) services.
 * [elasticsearch](https://github.com/elastic/elasticsearch-ruby/tree/master/elasticsearch) ⭐ 1,973 | 🐛 27 | 🌐 Ruby | 📅 2026-12-01 -
   Ruby client and API for [Elasticsearch](https://www.elastic.co/).
@@ -403,13 +403,13 @@ Libraries for language aware string manipulation, i.e. search, pattern matching,
 case conversion, transcoding, regular expressions which need information about
 the underlying language.
 
-* [active\_support](https://github.com/rails/rails/tree/master/activesupport/lib/active_support) ⭐ 59,161 | 🐛 1,734 | 🌐 Ruby | 📅 2026-12-01 -
+* [active\_support](https://github.com/rails/rails/tree/master/activesupport/lib/active_support) ⭐ 59,190 | 🐛 1,741 | 🌐 Ruby | 📅 2026-12-03 -
   RoR `ActiveSupport` gem has various string extensions that can handle case.
-* [fuzzy\_match](https://github.com/seamusabshere/fuzzy_match) ⭐ 686 | 🐛 18 | 🌐 Ruby | 📅 2021-05-11 -
+* [fuzzy\_match](https://github.com/seamusabshere/fuzzy_match) ⭐ 685 | 🐛 18 | 🌐 Ruby | 📅 2021-05-11 -
   Fuzzy string comparison with Distance measures and Regular Expression.
-* [verbal\_expressions](https://github.com/ryan-endacott/verbal_expressions) ⭐ 568 | 🐛 11 | 🌐 Ruby | 📅 2023-01-09 -
+* [verbal\_expressions](https://github.com/ryan-endacott/verbal_expressions) ⭐ 567 | 🐛 11 | 🌐 Ruby | 📅 2023-01-09 -
   Make difficult regular expressions easy.
-* [regexp-examples](https://github.com/tom-lord/regexp-examples) ⭐ 518 | 🐛 9 | 🌐 Ruby | 📅 2024-05-20 -
+* [regexp-examples](https://github.com/tom-lord/regexp-examples) ⭐ 517 | 🐛 9 | 🌐 Ruby | 📅 2024-05-20 -
   Generate strings that match a given regular expression.
 * [fuzzy-string-match](https://github.com/kiyoka/fuzzy-string-match) ⭐ 287 | 🐛 10 | 🌐 Ruby | 📅 2020-02-29 -
   Fuzzy string matching library for Ruby.
@@ -499,7 +499,7 @@ the underlying language.
 
 * [Words Counted](http://rubywordcount.com/) -
   examples of customizable word statistics powered by
-  [words\_counted](https://github.com/abitdodgy/words_counted) ⭐ 165 | 🐛 7 | 🌐 Ruby | 📅 2021-10-28.
+  [words\_counted](https://github.com/abitdodgy/words_counted) ⭐ 164 | 🐛 7 | 🌐 Ruby | 📅 2021-10-28.
 * [Going the Distance](https://github.com/schneems/going_the_distance) ⭐ 60 | 🐛 1 | 🌐 Ruby | 📅 2016-09-07 -
   Implementations of various distance algorithms with example calculations.
 * [Named entity recognition with Stanford NER and Ruby](https://github.com/mblongii/ruby-ner) ⭐ 19 | 🐛 1 | 🌐 Ruby | 📅 2022-12-16 -
@@ -532,20 +532,20 @@ on the code here.
 
 * [ferret](https://github.com/dbalmain/ferret) ⭐ 280 | 🐛 10 | 🌐 C | 📅 2023-02-01 -
   Information Retrieval in C and Ruby.
-* [summarize](https://github.com/ssoper/summarize) ⭐ 203 | 🐛 6 | 🌐 Ruby | 📅 2012-04-23 -
+* [summarize](https://github.com/ssoper/summarize) ⭐ 202 | 🐛 6 | 🌐 Ruby | 📅 2012-04-23 -
   Ruby native wrapper for [Open Text Summarizer](https://github.com/neopunisher/Open-Text-Summarizer) ⭐ 242 | 🐛 3 | 🌐 Shell | 📅 2018-10-21.
 
 ## Related Resources
 
 * [Awesome TensorFlow](https://github.com/jtoy/awesome-tensorflow) ⭐ 17,534 | 🐛 34 | 📅 2026-02-08 -
   Machine Learning with TensorFlow libraries.
-* [Awesome Ruby](https://github.com/markets/awesome-ruby#natural-language-processing) ⭐ 14,192 | 🐛 15 | 📅 2026-11-17 -
+* [Awesome Ruby](https://github.com/markets/awesome-ruby#natural-language-processing) ⭐ 14,193 | 🐛 14 | 📅 2026-11-17 -
   Among other awesome items a short list of NLP related projects.
 * [Awesome OCR](https://github.com/kba/awesome-ocr) ⭐ 3,129 | 🐛 81 | 📅 2024-07-06 -
   Multitude of OCR (Optical Character Recognition) resources.
-* [Speech and Natural Language Processing](https://github.com/edobashira/speech-language-processing) ⭐ 2,226 | 🐛 18 | 📅 2019-04-02 -
+* [Speech and Natural Language Processing](https://github.com/edobashira/speech-language-processing) ⭐ 2,225 | 🐛 19 | 📅 2019-04-02 -
   General List of NLP related resources (mostly not for Ruby programmers).
-* [Ruby NLP](https://github.com/diasks2/ruby-nlp) ⭐ 1,284 | 🐛 2 | 📅 2023-03-05 -
+* [Ruby NLP](https://github.com/diasks2/ruby-nlp) ⭐ 1,283 | 🐛 2 | 📅 2023-03-05 -
   State-of-Art collection of Ruby libraries for NLP.
 * [iRuby](https://github.com/SciRuby/iruby) ⭐ 926 | 🐛 49 | 🌐 Ruby | 📅 2026-06-30 - IRuby kernel for Jupyter (formelly IPython).
 * [Neural Machine Translation Implementations](https://github.com/jonsafari/nmt-list) ⭐ 364 | 🐛 3 | 📅 2022-07-27
@@ -582,4 +582,4 @@ work. If not, see <https://creativecommons.org/publicdomain/zero/1.0/>.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
